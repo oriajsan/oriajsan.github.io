@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-22",
   "projects": [
     {
       "id": "flipdesk",
       "commits": 903,
-      "pullRequests": 344,
+      "pullRequests": 348,
       "weeks": {
         "2025-04-28": 4,
         "2025-05-05": 5,
